@@ -4,13 +4,13 @@ import ThemeToggle from '../components/ThemeToggle';
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors">
+    <div className="min-h-screen bg-background text-foreground transition-colors font-mono">
       <ThemeToggle />
       
       <div className="max-w-4xl mx-auto px-8 py-16">
         <header className="mb-16">
           <h1 className="text-4xl font-bold mb-4">John Doe</h1>
-          <p className="text-xl text-gray-600 dark:text-gray-400">Full Stack Developer</p>
+          <p className="text-xl text-muted-foreground">Full Stack Developer</p>
         </header>
 
         <section className="mb-16">
@@ -38,7 +38,7 @@ const Index = () => {
           <div className="space-y-8">
             <div>
               <h3 className="text-xl font-medium mb-2">Senior Full Stack Developer</h3>
-              <p className="text-gray-600 dark:text-gray-400 mb-3">Tech Innovations Inc. | 2021 - Present</p>
+              <p className="text-muted-foreground mb-3">Tech Innovations Inc. | 2021 - Present</p>
               <p>
                 Leading the development of a cloud-based SaaS platform serving over 10,000 users. 
                 Responsible for architecture decisions, code reviews, and mentoring junior developers. 
@@ -48,7 +48,7 @@ const Index = () => {
             
             <div>
               <h3 className="text-xl font-medium mb-2">Full Stack Developer</h3>
-              <p className="text-gray-600 dark:text-gray-400 mb-3">Digital Solutions Co. | 2019 - 2021</p>
+              <p className="text-muted-foreground mb-3">Digital Solutions Co. | 2019 - 2021</p>
               <p>
                 Developed and maintained multiple client-facing web applications using React, Node.js, 
                 and PostgreSQL. Collaborated with design teams to implement responsive user interfaces 
@@ -58,7 +58,7 @@ const Index = () => {
             
             <div>
               <h3 className="text-xl font-medium mb-2">Frontend Developer</h3>
-              <p className="text-gray-600 dark:text-gray-400 mb-3">StartupXYZ | 2018 - 2019</p>
+              <p className="text-muted-foreground mb-3">StartupXYZ | 2018 - 2019</p>
               <p>
                 Built responsive web applications from scratch using modern JavaScript frameworks. 
                 Focused on performance optimization and user experience improvements. Worked in an 
