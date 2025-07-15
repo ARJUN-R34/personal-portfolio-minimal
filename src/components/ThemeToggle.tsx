@@ -1,5 +1,6 @@
 
 import React from 'react';
+import { Sun, Moon } from 'lucide-react';
 import { useTheme } from '../contexts/ThemeContext';
 
 const ThemeToggle: React.FC = () => {
@@ -8,9 +9,10 @@ const ThemeToggle: React.FC = () => {
   return (
     <button
       onClick={toggleTheme}
-      className="fixed top-4 right-4 p-2 text-sm border border-border rounded bg-background text-foreground hover:bg-accent hover:text-accent-foreground transition-colors font-mono"
+      className="fixed top-4 right-4 p-2 border border-border rounded bg-background text-foreground hover:bg-accent hover:text-accent-foreground transition-colors font-mono"
+      aria-label={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}
     >
-      {theme === 'light' ? 'Dark' : 'Light'} Mode
+      {theme === 'light' ? <Moon size={20} /> : <Sun size={20} />}
     </button>
   );
 };
