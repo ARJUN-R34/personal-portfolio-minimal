@@ -57,13 +57,13 @@ All colors MUST be HSL.
   }
 
   .dark {
-    --background: 0 0% 8%;
+    --background: 0 0% 4%;
     --foreground: 210 40% 98%;
 
-    --card: 0 0% 8%;
+    --card: 0 0% 4%;
     --card-foreground: 210 40% 98%;
 
-    --popover: 0 0% 8%;
+    --popover: 0 0% 4%;
     --popover-foreground: 210 40% 98%;
 
     --primary: 210 40% 98%;
@@ -84,13 +84,20 @@ All colors MUST be HSL.
     --border: 217.2 32.6% 17.5%;
     --input: 217.2 32.6% 17.5%;
     --ring: 212.7 26.8% 83.9%;
+
     --sidebar-background: 240 5.9% 10%;
+
     --sidebar-foreground: 240 4.8% 95.9%;
+
     --sidebar-primary: 224.3 76.3% 48%;
     --sidebar-primary-foreground: 0 0% 100%;
+
     --sidebar-accent: 240 3.7% 15.9%;
+
     --sidebar-accent-foreground: 240 4.8% 95.9%;
+
     --sidebar-border: 240 3.7% 15.9%;
+
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
 }
@@ -99,11 +106,11 @@ All colors MUST be HSL.
   * {
     @apply border-border;
   }
-
   body {
     @apply bg-background text-foreground;
     font-family: 'Courier New', 'Monaco', 'Menlo', 'Consolas', monospace;
     position: relative;
+    background-color: hsl(0, 0%, 2%);
   }
 
   body::before {
@@ -113,17 +120,50 @@ All colors MUST be HSL.
     left: 0;
     width: 100%;
     height: 100%;
-    opacity: 0.03;
+    opacity: 0.015;
     z-index: -1;
     background-image: 
-      radial-gradient(circle at 1px 1px, rgba(0,0,0,0.15) 1px, transparent 0);
-    background-size: 20px 20px;
+      radial-gradient(circle at 20% 50%, white 1px, transparent 1px),
+      radial-gradient(circle at 70% 20%, white 1px, transparent 1px),
+      radial-gradient(circle at 40% 80%, white 1px, transparent 1px),
+      radial-gradient(circle at 90% 60%, white 1px, transparent 1px),
+      radial-gradient(circle at 10% 90%, white 1px, transparent 1px),
+      linear-gradient(90deg, transparent 70%, rgba(255,255,255,0.03) 71%, transparent 72%),
+      linear-gradient(0deg, transparent 70%, rgba(255,255,255,0.03) 71%, transparent 72%);
+    background-size: 3px 3px, 5px 5px, 4px 4px, 6px 6px, 2px 2px, 1px 1px, 1px 1px;
+    background-position: 0 0, 1px 1px, 2px 0, 0 1px, 1px 2px, 0 0, 0 0;
+    animation: tvStatic 0.1s infinite linear;
     pointer-events: none;
   }
 
   .dark body::before {
-    opacity: 0.05;
+    opacity: 0.008;
     background-image: 
-      radial-gradient(circle at 1px 1px, rgba(255,255,255,0.1) 1px, transparent 0);
+      radial-gradient(circle at 25% 45%, rgba(255,255,255,0.8) 0.5px, transparent 0.5px),
+      radial-gradient(circle at 75% 25%, rgba(255,255,255,0.6) 0.5px, transparent 0.5px),
+      radial-gradient(circle at 45% 85%, rgba(255,255,255,0.7) 0.5px, transparent 0.5px),
+      radial-gradient(circle at 85% 65%, rgba(255,255,255,0.5) 0.5px, transparent 0.5px),
+      radial-gradient(circle at 15% 95%, rgba(255,255,255,0.9) 0.5px, transparent 0.5px),
+      linear-gradient(90deg, transparent 60%, rgba(255,255,255,0.02) 61%, transparent 62%),
+      linear-gradient(45deg, transparent 60%, rgba(255,255,255,0.01) 61%, transparent 62%);
+    background-size: 2px 2px, 4px 4px, 3px 3px, 5px 5px, 1px 1px, 1px 1px, 1px 1px;
+  }
+
+  @keyframes tvStatic {
+    0% { 
+      background-position: 0 0, 1px 1px, 2px 0, 0 1px, 1px 2px, 0 0, 0 0; 
+    }
+    25% { 
+      background-position: 1px 0, 0 2px, 1px 1px, 2px 0, 0 1px, 0 0, 0 0; 
+    }
+    50% { 
+      background-position: 2px 1px, 1px 0, 0 2px, 1px 1px, 2px 0, 0 0, 0 0; 
+    }
+    75% { 
+      background-position: 0 2px, 2px 1px, 1px 0, 0 2px, 1px 1px, 0 0, 0 0; 
+    }
+    100% { 
+      background-position: 1px 1px, 0 0, 2px 1px, 1px 0, 0 2px, 0 0, 0 0; 
+    }
   }
 }
