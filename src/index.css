@@ -9,7 +9,7 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
+    --background: 0 0% 96%;
     --foreground: 222.2 84% 4.9%;
 
     --card: 0 0% 100%;
@@ -57,7 +57,7 @@ All colors MUST be HSL.
   }
 
   .dark {
-    --background: 0 0% 4%;
+    --background: 0 0% 6%;
     --foreground: 210 40% 98%;
 
     --card: 0 0% 4%;
@@ -110,7 +110,6 @@ All colors MUST be HSL.
     @apply bg-background text-foreground;
     font-family: 'Courier New', 'Monaco', 'Menlo', 'Consolas', monospace;
     position: relative;
-    background-color: hsl(0, 0%, 2%);
   }
 
   body::before {
@@ -120,7 +119,7 @@ All colors MUST be HSL.
     left: 0;
     width: 100%;
     height: 100%;
-    opacity: 0.015;
+    opacity: 0.035;
     z-index: -1;
     background-image: 
       radial-gradient(circle at 20% 50%, white 1px, transparent 1px),
@@ -128,42 +127,83 @@ All colors MUST be HSL.
       radial-gradient(circle at 40% 80%, white 1px, transparent 1px),
       radial-gradient(circle at 90% 60%, white 1px, transparent 1px),
       radial-gradient(circle at 10% 90%, white 1px, transparent 1px),
-      linear-gradient(90deg, transparent 70%, rgba(255,255,255,0.03) 71%, transparent 72%),
-      linear-gradient(0deg, transparent 70%, rgba(255,255,255,0.03) 71%, transparent 72%);
-    background-size: 3px 3px, 5px 5px, 4px 4px, 6px 6px, 2px 2px, 1px 1px, 1px 1px;
-    background-position: 0 0, 1px 1px, 2px 0, 0 1px, 1px 2px, 0 0, 0 0;
-    animation: tvStatic 0.1s infinite linear;
+      radial-gradient(circle at 30% 10%, white 0.5px, transparent 0.5px),
+      radial-gradient(circle at 80% 40%, white 0.5px, transparent 0.5px),
+      linear-gradient(90deg, transparent 65%, rgba(255,255,255,0.06) 66%, transparent 67%),
+      linear-gradient(0deg, transparent 65%, rgba(255,255,255,0.06) 66%, transparent 67%),
+      linear-gradient(45deg, transparent 65%, rgba(255,255,255,0.03) 66%, transparent 67%);
+    background-size: 3px 3px, 5px 5px, 4px 4px, 6px 6px, 2px 2px, 1px 1px, 1.5px 1.5px, 1px 1px, 1px 1px, 2px 2px;
+    background-position: 0 0, 1px 1px, 2px 0, 0 1px, 1px 2px, 0.5px 0.5px, 1.5px 1.5px, 0 0, 0 0, 1px 1px;
+    animation: tvStatic 0.08s infinite linear;
     pointer-events: none;
   }
 
   .dark body::before {
-    opacity: 0.008;
-    background-image: 
-      radial-gradient(circle at 25% 45%, rgba(255,255,255,0.8) 0.5px, transparent 0.5px),
-      radial-gradient(circle at 75% 25%, rgba(255,255,255,0.6) 0.5px, transparent 0.5px),
-      radial-gradient(circle at 45% 85%, rgba(255,255,255,0.7) 0.5px, transparent 0.5px),
-      radial-gradient(circle at 85% 65%, rgba(255,255,255,0.5) 0.5px, transparent 0.5px),
-      radial-gradient(circle at 15% 95%, rgba(255,255,255,0.9) 0.5px, transparent 0.5px),
-      linear-gradient(90deg, transparent 60%, rgba(255,255,255,0.02) 61%, transparent 62%),
-      linear-gradient(45deg, transparent 60%, rgba(255,255,255,0.01) 61%, transparent 62%);
-    background-size: 2px 2px, 4px 4px, 3px 3px, 5px 5px, 1px 1px, 1px 1px, 1px 1px;
+    opacity: 0;
   }
 
   @keyframes tvStatic {
     0% { 
-      background-position: 0 0, 1px 1px, 2px 0, 0 1px, 1px 2px, 0 0, 0 0; 
+      background-position: 0 0, 1px 1px, 2px 0, 0 1px, 1px 2px, 0.5px 0.5px, 1.5px 1.5px, 0 0, 0 0, 1px 1px; 
     }
     25% { 
-      background-position: 1px 0, 0 2px, 1px 1px, 2px 0, 0 1px, 0 0, 0 0; 
+      background-position: 1px 0, 0 2px, 1px 1px, 2px 0, 0 1px, 1px 1px, 0.5px 1.5px, 0 0, 0 0, 2px 0; 
     }
     50% { 
-      background-position: 2px 1px, 1px 0, 0 2px, 1px 1px, 2px 0, 0 0, 0 0; 
+      background-position: 2px 1px, 1px 0, 0 2px, 1px 1px, 2px 0, 0.5px 0, 1px 0.5px, 0 0, 0 0, 0 1px; 
     }
     75% { 
-      background-position: 0 2px, 2px 1px, 1px 0, 0 2px, 1px 1px, 0 0, 0 0; 
+      background-position: 0 2px, 2px 1px, 1px 0, 0 2px, 1px 1px, 1.5px 0.5px, 0 1px, 0 0, 0 0, 1px 2px; 
     }
     100% { 
-      background-position: 1px 1px, 0 0, 2px 1px, 1px 0, 0 2px, 0 0, 0 0; 
+      background-position: 1px 1px, 0 0, 2px 1px, 1px 0, 0 2px, 0 0.5px, 2px 1px, 0 0, 0 0, 2px 1px; 
     }
+  }
+
+  /* Wallet Connect Animations */
+  @keyframes confettiFall {
+    to {
+      transform: translateY(100vh) rotate(360deg);
+    }
+  }
+  
+  @keyframes twinkle {
+    0%, 100% { 
+      opacity: 0.3; 
+      transform: scale(1); 
+    }
+    50% { 
+      opacity: 1; 
+      transform: scale(1.5); 
+    }
+  }
+
+  /* Neon Circle Animations for Theme Toggle */
+  @keyframes neonTravelCircle {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes neonTravelCircleDelayed {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+}
+
+@layer utilities {
+  .animate-neon-circle {
+    animation: neonTravelCircle 3s infinite linear;
+  }
+  
+  .animate-neon-circle-delayed {
+    animation: neonTravelCircleDelayed 4s infinite linear reverse;
   }
 }
