@@ -7,7 +7,10 @@ const Index = () => {
 
   useEffect(() => {
     const currentHostname = window.location.hostname;
-    setDesignerUrl(`https://ui.${currentHostname}`);
+    const designerHostname = currentHostname.startsWith('www.') 
+      ? currentHostname.replace('www.', 'ui.')
+      : `ui.${currentHostname}`;
+    setDesignerUrl(`https://${designerHostname}`);
   }, []);
 
   return (
