@@ -9,16 +9,17 @@ const Index = () => {
       
       <div className="max-w-4xl mx-auto px-8 py-16">
         <header className="mb-16">
-          <h1 className="text-4xl font-bold mb-4">john doe</h1>
-          <p className="text-xl text-muted-foreground">full stack developer</p>
+          <h1 className="text-4xl font-bold mb-4">arjun sasikumar</h1>
+          <p className="text-xl text-muted-foreground">full stack web3 wizard</p>
         </header>
 
         <section className="mb-16">
           <h2 className="text-2xl font-semibold mb-6">about</h2>
           <div className="space-y-4">
             <p>
-              i am a passionate full stack developer with over 5 years of experience building web applications. 
-              i enjoy solving complex problems and creating efficient, scalable solutions that make a real impact.
+              hey, i'm arjun. i'm a full stack developer who loves building things that people actually use.
+              i've been in the web and blockchain space for a while now, working with startups and building my own products along the way. i enjoy turning complex problems into clean, scalable solutions, and i care about writing code that's practical, not just pretty.
+              when i'm not coding, i'm usually exploring a new tech rabbit hole, planning my next side project, or blasting old school rock and metal music. i believe in staying curious, building in public, and keeping things simple.
             </p>
             <p>
               my journey in software development began during my computer science studies, where i discovered 
@@ -37,32 +38,30 @@ const Index = () => {
           <h2 className="text-2xl font-semibold mb-6">experience</h2>
           <div className="space-y-8">
             <div>
-              <h3 className="text-xl font-medium mb-2">senior full stack developer</h3>
-              <p className="text-muted-foreground mb-3">tech innovations inc. | 2021 - present</p>
-              <p>
-                leading the development of a cloud-based saas platform serving over 10,000 users. 
-                responsible for architecture decisions, code reviews, and mentoring junior developers. 
-                implemented microservices architecture that improved system scalability by 300%.
+              <h3 className="text-xl font-medium mb-2">core fullstack web3 engineer</h3>
+              <p className="text-muted-foreground mb-3">tria | august 2024 - present</p>
+              <p className="pb-6">
+                handling the web3 part, managing transactions, crosschain infra & account abstraction side of things.
+                responsible for building and maintaining backend api's and smart contracts.
+                leading the development of the core-part of the product - best path avs.
               </p>
             </div>
             
             <div>
-              <h3 className="text-xl font-medium mb-2">full stack developer</h3>
-              <p className="text-muted-foreground mb-3">digital solutions co. | 2019 - 2021</p>
-              <p>
-                developed and maintained multiple client-facing web applications using react, node.js, 
-                and postgresql. collaborated with design teams to implement responsive user interfaces 
-                and worked closely with devops to establish ci/cd pipelines.
+              <h3 className="text-xl font-medium mb-2">full stack web3 engineer</h3>
+              <p className="text-muted-foreground mb-3">pay3 | january 2023 - july 2024</p>
+              <p className="pb-6">
+                leading the architecture, development and maintenance of all things web3 at pay3.
+                manage and building highly scalable nodejs backend infra.
               </p>
             </div>
             
             <div>
-              <h3 className="text-xl font-medium mb-2">frontend developer</h3>
-              <p className="text-muted-foreground mb-3">startupxyz | 2018 - 2019</p>
+              <h3 className="text-xl font-medium mb-2">founding engineer, backend & web3</h3>
+              <p className="text-muted-foreground mb-3">safle network pvt. ltd. | august 2019 - december 2022</p>
               <p>
-                built responsive web applications from scratch using modern javascript frameworks. 
-                focused on performance optimization and user experience improvements. worked in an 
-                agile environment with cross-functional teams to deliver features on tight deadlines.
+                built authentication systems and scalable nodejs backend infra for safle network.
+                built and maintained the web3 infra for safle network and smart contracts for safle token and safle id.
               </p>
             </div>
           </div>
@@ -71,24 +70,29 @@ const Index = () => {
         <section className="mb-16">
           <h2 className="text-2xl font-semibold mb-6">skills</h2>
           <div className="space-y-4">
-            <div>
+            <div className="pb-6">
               <h3 className="text-lg font-medium mb-2">programming languages</h3>
-              <p>javascript, typescript, python, java, go, sql</p>
+              <p>javascript, typescript, solidity</p>
             </div>
             
-            <div>
+            <div className="pb-6">
               <h3 className="text-lg font-medium mb-2">frontend technologies</h3>
-              <p>react, vue.js, angular, html5, css3, tailwind css, next.js, webpack</p>
+              <p>react, next.js, webpack</p>
             </div>
             
-            <div>
+            <div className="pb-6">
               <h3 className="text-lg font-medium mb-2">backend technologies</h3>
-              <p>node.js, express, django, spring boot, graphql, rest apis, microservices</p>
+              <p>node.js, nest.js, rest apis, microservices, websockets</p>
             </div>
             
-            <div>
+            <div className="pb-6">
               <h3 className="text-lg font-medium mb-2">databases & tools</h3>
-              <p>postgresql, mongodb, redis, docker, kubernetes, aws, git, jenkins</p>
+              <p>mongodb, redis, docker, git, jenkins</p>
+            </div>
+
+            <div className="pb-6">
+              <h3 className="text-lg font-medium mb-2">web3 technologies</h3>
+              <p>evm, solana, web3.js, ethers.js, hardhat, foundry, openzeppelin</p>
             </div>
           </div>
         </section>
@@ -97,43 +101,43 @@ const Index = () => {
           <h2 className="text-2xl font-semibold mb-6">projects</h2>
           <div className="space-y-6">
             <div>
-              <h3 className="text-lg font-medium mb-2">e-commerce platform</h3>
+              <h3 className="text-lg font-medium mb-2">walletx</h3>
               <p>
-                built a full-stack e-commerce solution with react frontend and node.js backend. 
-                features include user authentication, payment processing, inventory management, 
-                and admin dashboard. handles thousands of transactions daily.
+                walletx is an eip4337 account abstraction based smart wallet extension and is a winner of ethonline hackathon 2023.
+                walletx offers completely gasless transactions using an advertisement infra. the users can watch an ad and enable gasless transactions.
               </p>
             </div>
             
             <div>
-              <h3 className="text-lg font-medium mb-2">task management app</h3>
+              <h3 className="text-lg font-medium mb-2">blockutils</h3>
               <p>
-                developed a collaborative task management application with real-time updates 
-                using websockets. implemented drag-and-drop functionality, team collaboration 
-                features, and automated reporting systems.
+                blockutils is a suite of tools for developers to build on Ethereum. right from all types of converters, wallet generation utilities to transaction simulation and contract interaction, blockutils is a swiss army knife for web3 devs.
               </p>
             </div>
             
             <div>
-              <h3 className="text-lg font-medium mb-2">data analytics dashboard</h3>
+              <h3 className="text-lg font-medium mb-2">asset tracker</h3>
               <p>
-                created an interactive dashboard for business intelligence using react and d3.js. 
-                processes large datasets and provides real-time visualizations for key business 
-                metrics and kpis.
+                asset tracker is a one-stop library for users to track their assets and holdings across multiple evm and non-evm chains. this library can be used to discover fungible/non-fungible assets, and transactions and also get their detailed information across supported chains.
               </p>
             </div>
           </div>
         </section>
 
-        <section>
+        <section className="mb-16">
           <h2 className="text-2xl font-semibold mb-6">contact</h2>
           <div className="space-y-2">
-            <p>email: john.doe@email.com</p>
-            <p>linkedin: linkedin.com/in/johndoe</p>
-            <p>github: github.com/johndoe</p>
-            <p>location: san francisco, ca</p>
+            <p>email: itsarjn@gmail.com</p>
+            <p>linkedin: linkedin.com/in/itsarjn</p>
+            <p>github: github.com/arjun-r34</p>
+            <p>location: bangalore, india</p>
           </div>
         </section>
+
+        <footer className="text-center text-sm text-muted-foreground">
+          <p className="mb-4"><a href="https://ui.itsarjn.com" className="text-blue-500" target="_blank" rel="noopener noreferrer">click here to visit the designer website</a></p>
+          <p>made with ❤️ by arjun</p>
+        </footer>
       </div>
     </div>
   );
