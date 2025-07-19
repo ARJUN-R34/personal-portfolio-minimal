@@ -1,8 +1,15 @@
 
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import ThemeToggle from '../components/ThemeToggle';
 
 const Index = () => {
+  const [designerUrl, setDesignerUrl] = useState('');
+
+  useEffect(() => {
+    const currentHostname = window.location.hostname;
+    setDesignerUrl(`https://ui.${currentHostname}`);
+  }, []);
+
   return (
     <div className="min-h-screen bg-background text-foreground transition-colors font-mono">
       <ThemeToggle />
@@ -135,7 +142,11 @@ const Index = () => {
         </section>
 
         <footer className="text-center text-sm text-muted-foreground">
-          <p className="mb-4"><a href="https://ui.itsarjn.com" className="text-blue-500" target="_blank" rel="noopener noreferrer">click here to visit the designer website</a></p>
+          <p className="mb-4">
+            <a href={designerUrl} className="text-blue-500" target="_blank" rel="noopener noreferrer">
+              click here to visit the designer website
+            </a>
+          </p>
           <p>made with ❤️ by arjun</p>
         </footer>
       </div>
