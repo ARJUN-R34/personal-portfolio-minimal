@@ -32,7 +32,6 @@ const Index = () => {
             </p>
             <p>
               my expertise lies in building wallets and wallet infra, researching and building on the bleeding edge of account abstraction and smart wallet development.
-              
             </p>
             <p>
               when i'm not coding, i'm usually exploring a new tech rabbit hole, planning my next side project, or blasting old school rock and metal music. i believe in staying curious, building in public, and keeping things simple.
