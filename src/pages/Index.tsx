@@ -29,17 +29,12 @@ const Index = () => {
             <p>
               hey, i'm arjun. i'm a full stack developer who loves building things that people actually use.
               i've been in the web and blockchain space for a while now, working with startups and building my own products along the way. i enjoy turning complex problems into clean, scalable solutions, and i care about writing code that's practical, not just pretty.
+            </p>
+            <p>
+              my expertise lies in building wallets and wallet infra, researching and building on the bleeding edge of account abstraction and smart wallet development.
+            </p>
+            <p>
               when i'm not coding, i'm usually exploring a new tech rabbit hole, planning my next side project, or blasting old school rock and metal music. i believe in staying curious, building in public, and keeping things simple.
-            </p>
-            <p>
-              my journey in software development began during my computer science studies, where i discovered 
-              my love for both front-end user experiences and back-end system architecture. since then, i've 
-              worked with startups and established companies to deliver high-quality software solutions.
-            </p>
-            <p>
-              when i'm not coding, you can find me exploring new technologies, contributing to open source 
-              projects, or enjoying the outdoors. i believe in continuous learning and staying up-to-date 
-              with the latest industry trends and best practices.
             </p>
           </div>
         </section>
