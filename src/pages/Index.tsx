@@ -135,6 +135,8 @@ const Index = () => {
             <p>email: itsarjn@gmail.com</p>
             <p>linkedin: linkedin.com/in/itsarjn</p>
             <p>github: github.com/arjun-r34</p>
+            <p>twitter: twitter.com/itsarjn</p>
+            <p>schedule a call with me: https://cal.com/itsarjn</p>
             <p>location: bangalore, india</p>
           </div>
         </section>
