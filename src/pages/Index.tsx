@@ -20,21 +20,21 @@ const Index = () => {
       <div className="max-w-4xl mx-auto px-8 py-16">
         <header className="mb-16">
           <h1 className="text-4xl font-bold mb-4">arjun sasikumar</h1>
-          <p className="text-xl text-muted-foreground">full stack web3 wizard</p>
+          <p className="text-xl text-muted-foreground">full-stack web3 engineer | wallet & infra specialist</p>
         </header>
 
         <section className="mb-16">
           <h2 className="text-2xl font-semibold mb-6">about</h2>
           <div className="space-y-4">
             <p>
-              hey, i'm arjun. i'm a full stack developer who loves building things that people actually use.
-              i've been in the web and blockchain space for a while now, working with startups and building my own products along the way. i enjoy turning complex problems into clean, scalable solutions, and i care about writing code that's practical, not just pretty.
+              hey, 👋🏼 i’m arjun — a full-stack developer who loves building products that people actually use.
+              i’ve spent the past few years deep in the web and blockchain ecosystem, working with startups and crafting my own products from scratch.
             </p>
             <p>
-              my expertise lies in building wallets and wallet infra, researching and building on the bleeding edge of account abstraction and smart wallet development.
+              i enjoy turning complex systems into clean, scalable architectures, and i write code that’s practical, not ornamental. my core expertise lies in wallet infrastructure, account abstraction, and smart wallet development — building the rails for the next generation of web3 user experiences.
             </p>
             <p>
-              when i'm not coding, i'm usually exploring a new tech rabbit hole, planning my next side project, or blasting old school rock and metal music. i believe in staying curious, building in public, and keeping things simple.
+              when i’m not shipping code, you’ll probably find me exploring a new tech rabbit hole, sketching ideas for my next side project, or looping old-school rock and metal playlists. i believe in staying curious, building in public, and keeping things simple.
             </p>
           </div>
         </section>
@@ -44,29 +44,28 @@ const Index = () => {
           <div className="space-y-8">
             <div>
               <h3 className="text-xl font-medium mb-2">core fullstack web3 engineer</h3>
-              <p className="text-muted-foreground mb-3">tria | august 2024 - present</p>
+              <p className="text-muted-foreground mb-3">tria | august 2024 → present</p>
               <p className="pb-6">
-                handling the web3 part, managing transactions, crosschain infra & account abstraction side of things.
-                responsible for building and maintaining backend api's and smart contracts.
-                leading the development of the core-part of the product - best path avs.
+                leading the web3 side of tria — managing transactions, cross-chain infrastructure, and account abstraction.
+                building and maintaining backend apis, smart contracts, and the core logic behind best path avs.
               </p>
             </div>
             
             <div>
               <h3 className="text-xl font-medium mb-2">full stack web3 engineer</h3>
-              <p className="text-muted-foreground mb-3">pay3 | january 2023 - july 2024</p>
+              <p className="text-muted-foreground mb-3">pay3 | january 2023 → july 2024</p>
               <p className="pb-6">
-                leading the architecture, development and maintenance of all things web3 at pay3.
-                manage and building highly scalable nodejs backend infra.
+                architected and maintained all web3 systems and backend infrastructure at pay3.
+                managed and built highly scalable nodejs backend infra.
               </p>
             </div>
             
             <div>
               <h3 className="text-xl font-medium mb-2">founding engineer, backend & web3</h3>
-              <p className="text-muted-foreground mb-3">safle network pvt. ltd. | august 2019 - december 2022</p>
+              <p className="text-muted-foreground mb-3">safle network pvt. ltd. | august 2019 → december 2022</p>
               <p>
-                built authentication systems and scalable nodejs backend infra for safle network.
-                built and maintained the web3 infra for safle network and smart contracts for safle token and safle id.
+                built the authentication systems, node.js backend, and smart contracts powering safle network.
+                developed and maintained safle’s wallet and identity infrastructure, including the safle token and safle id.
               </p>
             </div>
           </div>
@@ -105,25 +104,27 @@ const Index = () => {
         <section className="mb-16">
           <h2 className="text-2xl font-semibold mb-6">projects</h2>
           <div className="space-y-6">
-            <div>
-              <h3 className="text-lg font-medium mb-2">walletx</h3>
+            <div className="pb-6">
+              <h3 className="text-lg font-medium mb-2">walletx | an erc-4337 account abstraction wallet extension — winner of ethonline 2023.</h3>
               <p>
-                walletx is an eip4337 account abstraction based smart wallet extension and is a winner of ethonline hackathon 2023.
-                walletx offers completely gasless transactions using an advertisement infra. the users can watch an ad and enable gasless transactions.
+                walletx offers gasless transactions powered by an ad-based infra layer.
+                users can watch ads to cover gas fees, enabling a truly frictionless web3 experience.
               </p>
             </div>
             
-            <div>
-              <h3 className="text-lg font-medium mb-2">blockutils</h3>
+            <div className="pb-6">
+              <h3 className="text-lg font-medium mb-2">blockutils | a swiss-army toolkit for web3 developers</h3>
               <p>
-                blockutils is a suite of tools for developers to build on Ethereum. right from all types of converters, wallet generation utilities to transaction simulation and contract interaction, blockutils is a swiss army knife for web3 devs.
+                from converters and wallet generators to transaction simulators and contract interfaces.
+                built to simplify ethereum development with plug-and-play utilities.
               </p>
             </div>
             
-            <div>
-              <h3 className="text-lg font-medium mb-2">asset tracker</h3>
+            <div className="pb-6">
+              <h3 className="text-lg font-medium mb-2">asset tracker | a multi-chain portfolio tracking library</h3>
               <p>
-                asset tracker is a one-stop library for users to track their assets and holdings across multiple evm and non-evm chains. this library can be used to discover fungible/non-fungible assets, and transactions and also get their detailed information across supported chains.
+                for discovering fungible and non-fungible assets.
+                supports both evm and non-evm chains, offering unified asset and transaction insights.
               </p>
             </div>
           </div>
@@ -132,12 +133,12 @@ const Index = () => {
         <section className="mb-16">
           <h2 className="text-2xl font-semibold mb-6">contact</h2>
           <div className="space-y-2">
-            <p>email: itsarjn@gmail.com</p>
-            <p>linkedin: linkedin.com/in/itsarjn</p>
-            <p>github: github.com/arjun-r34</p>
-            <p>twitter: twitter.com/itsarjn</p>
-            <p>schedule a call with me: https://cal.com/itsarjn</p>
-            <p>location: bangalore, india</p>
+            <p>📧 email: itsarjn@gmail.com</p>
+            <p>💼 linkedin: linkedin.com/in/itsarjn</p>
+            <p>💻 github: github.com/arjun-r34</p>
+            <p>🐦 twitter: twitter.com/itsarjn</p>
+            <p>📅 schedule a call: https://cal.com/itsarjn</p>
+            <p>📍 bangalore, india</p>
           </div>
         </section>
 
