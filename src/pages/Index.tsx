@@ -42,7 +42,7 @@ const Index = () => {
               <h3 className="text-xl font-medium mb-2">Core Fullstack Software Engineer</h3>
               <p className="text-muted-foreground mb-3">tria | august 2024 → present</p>
               <p className="pb-6">
-                i own wallet transaction and balance integrations across EVM networks, Solana, Bitcoin, Aptos, TRON, and XRP Ledger. i implemented BestPath routing and execution, plus EIP-7702 batching and sponsorship. i also built the Tria Earn vault indexer and APIs for Ethereum and Monad.
+                i own transaction handling and wallet data integrations across EVM networks, Solana, Bitcoin, Aptos, TRON, and XRP Ledger. i implemented BestPath routing and execution, plus EIP-7702 batching and sponsorship. i also built the Tria Earn vault indexer and APIs for Ethereum and Monad.
               </p>
             </div>
             
