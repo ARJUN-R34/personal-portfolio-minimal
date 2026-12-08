@@ -27,7 +27,7 @@ const Index = () => {
           <h2 className="text-2xl font-semibold mb-6">about</h2>
           <div className="space-y-4">
             <p>
-              hey, 👋🏼 i’m arjun. i build wallets and integrate new chains. that work takes me from signing transactions and routing them across networks to making sense of on-chain data.
+              hey, 👋🏼 i’m arjun. i build wallets and help people move money and other assets across EVM and non-EVM chains.
             </p>
             <p>
               away from the keyboard, i’m usually sketching a side project or looping an old-school rock and metal playlist.
