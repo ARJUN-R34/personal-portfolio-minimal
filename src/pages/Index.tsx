@@ -42,7 +42,7 @@ const Index = () => {
               <h3 className="text-xl font-medium mb-2">Core Fullstack Software Engineer</h3>
               <p className="text-muted-foreground mb-3">tria | august 2024 → present</p>
               <p className="pb-6">
-                i own transaction handling and wallet data integrations across EVM networks, Solana, Bitcoin, Aptos, TRON, and XRP Ledger. i implemented BestPath routing and execution, plus EIP-7702 batching and sponsorship. i also built the Tria Earn vault indexer and APIs for Ethereum and Monad.
+                i handle transactions and wallet data integrations across chains. i also build tools that help people move funds between networks.
               </p>
             </div>
             
@@ -50,7 +50,7 @@ const Index = () => {
               <h3 className="text-xl font-medium mb-2">full stack web3 engineer</h3>
               <p className="text-muted-foreground mb-3">pay3 | january 2023 → july 2024</p>
               <p className="pb-6">
-                led the Uniswap integration and built a Node.js service that aggregates quotes from DEXs and fiat providers. published SDKs for onboarding players and handling payments in web3 games.
+                i connected exchanges and payment providers so people could compare rates. i also built tools that game developers could use to get players started and take payments.
               </p>
             </div>
             
@@ -58,7 +58,7 @@ const Index = () => {
               <h3 className="text-xl font-medium mb-2">founding engineer, backend & web3</h3>
               <p className="text-muted-foreground mb-3">safle network pvt. ltd. | august 2019 → december 2022</p>
               <p>
-                built APIs for wallet clients and worked on the open-source Safle Vault SDK for client-side encryption and signing. built Asset Tracker to surface token balances, NFTs, and transaction history.
+                i built services for wallet apps and worked on how they sign transactions. i also helped people see what they hold and track their wallet activity.
               </p>
             </div>
           </div>
