@@ -20,21 +20,17 @@ const Index = () => {
       <div className="max-w-4xl mx-auto px-8 py-16">
         <header className="mb-16">
           <h1 className="text-4xl font-bold mb-4">arjun sasikumar</h1>
-          <p className="text-xl text-muted-foreground">full-stack web3 engineer | wallet & infra specialist</p>
+          <p className="text-xl text-muted-foreground">full-stack engineer building wallets and on-chain infrastructure.</p>
         </header>
 
         <section className="mb-16">
           <h2 className="text-2xl font-semibold mb-6">about</h2>
           <div className="space-y-4">
             <p>
-              hey, 👋🏼 i’m arjun — a full-stack developer who loves building products that people actually use.
-              i’ve spent the past few years deep in the web and blockchain ecosystem, working with startups and crafting my own products from scratch.
+              hey, 👋🏼 i’m arjun. i build browser extensions and signing SDKs, route cross-chain transactions, and turn on-chain data into APIs.
             </p>
             <p>
-              i enjoy turning complex systems into clean, scalable architectures, and i write code that’s practical, not ornamental. my core expertise lies in wallet infrastructure, account abstraction, and smart wallet development — building the rails for the next generation of web3 user experiences.
-            </p>
-            <p>
-              when i’m not shipping code, you’ll probably find me exploring a new tech rabbit hole, sketching ideas for my next side project, or looping old-school rock and metal playlists. i believe in staying curious, building in public, and keeping things simple.
+              away from the keyboard, i’m usually sketching a side project or looping an old-school rock and metal playlist.
             </p>
           </div>
         </section>
@@ -43,11 +39,10 @@ const Index = () => {
           <h2 className="text-2xl font-semibold mb-6">experience</h2>
           <div className="space-y-8">
             <div>
-              <h3 className="text-xl font-medium mb-2">core fullstack web3 engineer</h3>
+              <h3 className="text-xl font-medium mb-2">Core Fullstack Software Engineer</h3>
               <p className="text-muted-foreground mb-3">tria | august 2024 → present</p>
               <p className="pb-6">
-                leading the web3 side of tria — managing transactions, cross-chain infrastructure, and account abstraction.
-                building and maintaining backend apis, smart contracts, and the core logic behind best path avs.
+                i own wallet transaction and balance integrations across EVM networks, Solana, Bitcoin, Aptos, TRON, and XRP Ledger. i implemented BestPath routing and execution, plus EIP-7702 batching and sponsorship. i also built the Tria Earn vault indexer and APIs for Ethereum and Monad.
               </p>
             </div>
             
@@ -55,8 +50,7 @@ const Index = () => {
               <h3 className="text-xl font-medium mb-2">full stack web3 engineer</h3>
               <p className="text-muted-foreground mb-3">pay3 | january 2023 → july 2024</p>
               <p className="pb-6">
-                architected and maintained all web3 systems and backend infrastructure at pay3.
-                managed and built highly scalable nodejs backend infra.
+                led the Uniswap integration and built a Node.js service that aggregates quotes from DEXs and fiat providers. published SDKs for onboarding players and handling payments in web3 games.
               </p>
             </div>
             
@@ -64,8 +58,7 @@ const Index = () => {
               <h3 className="text-xl font-medium mb-2">founding engineer, backend & web3</h3>
               <p className="text-muted-foreground mb-3">safle network pvt. ltd. | august 2019 → december 2022</p>
               <p>
-                built the authentication systems, node.js backend, and smart contracts powering safle network.
-                developed and maintained safle’s wallet and identity infrastructure, including the safle token and safle id.
+                built APIs for wallet clients and worked on the open-source Safle Vault SDK for client-side encryption and signing. built Asset Tracker to surface token balances, NFTs, and transaction history.
               </p>
             </div>
           </div>
@@ -76,7 +69,7 @@ const Index = () => {
           <div className="space-y-4">
             <div className="pb-6">
               <h3 className="text-lg font-medium mb-2">programming languages</h3>
-              <p>javascript, typescript, solidity</p>
+              <p>typescript, javascript, solidity</p>
             </div>
             
             <div className="pb-6">
@@ -91,12 +84,12 @@ const Index = () => {
             
             <div className="pb-6">
               <h3 className="text-lg font-medium mb-2">databases & tools</h3>
-              <p>mongodb, redis, docker, git, jenkins</p>
+              <p>postgresql, mongodb, redis, docker, git, jenkins</p>
             </div>
 
             <div className="pb-6">
               <h3 className="text-lg font-medium mb-2">web3 technologies</h3>
-              <p>evm, solana, web3.js, ethers.js, hardhat, foundry, openzeppelin</p>
+              <p>wallet integrations, ERC-4337, EIP-7702, ERC-4626, evm, solana, web3.js, ethers.js, hardhat, foundry, openzeppelin</p>
             </div>
           </div>
         </section>
@@ -105,26 +98,23 @@ const Index = () => {
           <h2 className="text-2xl font-semibold mb-6">projects</h2>
           <div className="space-y-6">
             <div className="pb-6">
-              <h3 className="text-lg font-medium mb-2">walletx | an erc-4337 account abstraction wallet extension — winner of ethonline 2023.</h3>
+              <h3 className="text-lg font-medium mb-2">walletx | <a href="https://ethglobal.com/showcase/walletx-q8oxg" className="text-blue-500">ETHOnline 2023 Finalist</a></h3>
               <p>
-                walletx offers gasless transactions powered by an ad-based infra layer.
-                users can watch ads to cover gas fees, enabling a truly frictionless web3 experience.
+                an ERC-4337 browser wallet with passkey signing and transaction batching. users can pay fees in ERC-20 tokens or watch an ad to cover gas.
               </p>
             </div>
             
             <div className="pb-6">
-              <h3 className="text-lg font-medium mb-2">blockutils | a swiss-army toolkit for web3 developers</h3>
+              <h3 className="text-lg font-medium mb-2">blockutils | ethereum developer tools</h3>
               <p>
-                from converters and wallet generators to transaction simulators and contract interfaces.
-                built to simplify ethereum development with plug-and-play utilities.
+                convert values, generate wallets, simulate transactions, and interact with contracts in one toolkit.
               </p>
             </div>
             
             <div className="pb-6">
               <h3 className="text-lg font-medium mb-2">asset tracker | a multi-chain portfolio tracking library</h3>
               <p>
-                for discovering fungible and non-fungible assets.
-                supports both evm and non-evm chains, offering unified asset and transaction insights.
+                a library for reading token balances, NFTs, and transaction history across EVM and non-EVM chains.
               </p>
             </div>
           </div>
